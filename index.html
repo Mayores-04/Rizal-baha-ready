@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="BahaReady Rizal community flood reporting and local safety map." />
+  <meta name="theme-color" content="#0f6674" />
+  <title>BahaReady | Rizal Live Map</title>
+  <link rel="preconnect" href="https://unpkg.com" />
+  <link rel="preconnect" href="https://tile.openstreetmap.org" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+  <link rel="stylesheet" href="assets/css/base.css" />
+  <link rel="stylesheet" href="assets/css/components.css" />
+  <link rel="stylesheet" href="assets/css/pages.css" />
+  <link rel="stylesheet" href="assets/css/responsive.css" />
+</head>
+<body data-page="map">
+  <a class="skip-link" href="#mainContent">Skip to main content</a>
+  <div id="appHeader"></div>
+
+  <main id="mainContent">
+    <section class="hero">
+      <div class="page-container hero-grid">
+        <div>
+          <div class="location-chip"><svg viewBox="0 0 24 24"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg><span id="heroScopeName">Province of Rizal</span></div>
+          <p class="eyebrow"><span class="live-indicator"></span>Community flood monitoring</p>
+          <h1 id="heroTitle">Check flood and road conditions across Rizal.</h1>
+          <p class="hero-description" id="heroDescription">Switch between Rizal areas to focus the map and community status.</p>
+          <div class="hero-actions"><a class="button button-primary" href="#mapSection">Open live map</a><button class="button button-secondary" id="heroReportButton" type="button">Submit a report</button></div>
+          <div class="hero-trust-row">
+            <span><svg viewBox="0 0 24 24"><path d="M12 3 4 6v5c0 5 3.4 8.6 8 10 4.6-1.4 8-5 8-10V6l-8-3Z"/><path d="m8.5 12 2.2 2.2 4.8-5"/></svg>Verified and pending labels</span>
+            <span><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h10"/></svg>56 demo incident records</span>
+            <span><svg viewBox="0 0 24 24"><path d="M4 20h16M6 20V9l6-5 6 5v11M9 13h6"/></svg>28 demo evacuation centers</span>
+          </div>
+        </div>
+
+        <aside class="community-status-card" aria-label="Community status summary">
+          <div class="status-heading"><div><span class="eyebrow">Community status</span><h2 id="alertLevel">Elevated alert</h2></div><span class="status-chip" id="statusUpdated">Updated just now</span></div>
+          <div class="rainfall-block"><div class="rainfall-label"><span id="rainfallLabel">Reported area impact</span><strong id="impactPercent">67%</strong></div><div class="progress-track"><span id="impactBar" style="width:67%"></span></div></div>
+          <div class="status-metrics">
+            <article><span class="metric-icon-wrap flood-bg"><svg viewBox="0 0 24 24"><path d="M3 8c2.2-1.8 4.2-1.8 6 0s3.8 1.8 6 0 4.2-1.8 6 0M3 14c2.2-1.8 4.2-1.8 6 0s3.8 1.8 6 0 4.2-1.8 6 0"/></svg></span><div><small>Incident reports</small><strong><span id="activeReportCount">0</span> active</strong></div></article>
+            <article><span class="metric-icon-wrap road-bg"><svg viewBox="0 0 24 24"><path d="M7 3h10l2 18H5L7 3Z"/><path d="M12 6v4M12 14v4"/></svg></span><div><small>Road conditions</small><strong><span id="blockedRoadCount">0</span> concerns</strong></div></article>
+            <article><span class="metric-icon-wrap center-bg"><svg viewBox="0 0 24 24"><path d="m3 11 9-7 9 7"/><path d="M5 10v10h14V10M9 20v-6h6v6"/></svg></span><div><small>Evacuation centers</small><strong><span id="openCenterCount">0</span> open</strong></div></article>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="page-container advisory-wrap" id="advisoryWrap">
+      <div class="advisory" role="status"><span class="advisory-icon"><svg viewBox="0 0 24 24"><path d="M12 3 2.7 19h18.6L12 3Z"/><path d="M12 9v4M12 16h.01"/></svg></span><div><strong id="advisoryTitle">Monitor local conditions before travel</strong><p id="advisoryMessage">Select an area to see focused updates.</p></div><button class="text-button" id="dismissAdvisoryButton" type="button">Dismiss</button></div>
+    </section>
+
+    <section class="map-section" id="mapSection">
+      <div class="page-container">
+        <div class="section-heading"><div><p class="eyebrow">OpenStreetMap · working interactions</p><h2 id="mapSectionTitle">Rizal Community Incident Map</h2><p id="mapSectionDescription">Browse demo incidents across the province or focus on one city or municipality.</p></div><div class="updated-block"><span>Last updated</span><strong id="lastUpdatedText">Just now</strong></div></div>
+
+        <div class="overview-stats" aria-label="Incident overview">
+          <article><span class="stat-icon flood-bg"><svg viewBox="0 0 24 24"><path d="M4 8c2.2-1.8 4.2-1.8 6 0s3.8 1.8 6 0 4.2-1.8 6 0M4 14c2.2-1.8 4.2-1.8 6 0s3.8 1.8 6 0 4.2-1.8 6 0"/></svg></span><div><strong id="floodStat">0</strong><span>Flood reports</span></div></article>
+          <article><span class="stat-icon road-bg"><svg viewBox="0 0 24 24"><path d="M5 4h14l-2 16H7L5 4Z"/><path d="M12 7v3M12 14v3"/></svg></span><div><strong id="roadStat">0</strong><span>Road concerns</span></div></article>
+          <article><span class="stat-icon drainage-bg"><svg viewBox="0 0 24 24"><path d="M4 7h16M6 11h12M8 15h8M10 19h4"/></svg></span><div><strong id="drainageStat">0</strong><span>Drainage issues</span></div></article>
+          <article><span class="stat-icon rescue-bg"><svg viewBox="0 0 24 24"><path d="M12 3v18M3 12h18"/></svg></span><div><strong id="rescueStat">0</strong><span>Rescue requests</span></div></article>
+        </div>
+
+        <div class="map-workspace">
+          <section class="map-card" aria-label="Interactive map of Rizal Province">
+            <div class="map-toolbar">
+              <label class="map-search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.3-3.3"/></svg><input id="mapSearchInput" type="search" placeholder="Search report, road, barangay, or area" autocomplete="off" /></label>
+              <label class="toolbar-area-select" for="mapAreaSelect"><span>Area</span><select id="mapAreaSelect"></select></label>
+              <button class="button button-secondary toolbar-button" id="locateMeButton" type="button"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg>My location</button>
+              <button class="button button-secondary toolbar-button" id="resetMapButton" type="button">Reset view</button>
+            </div>
+            <div class="filter-row" id="filterRow" aria-label="Filter incidents">
+              <button class="filter-chip active" type="button" data-filter="all">All incidents</button>
+              <button class="filter-chip" type="button" data-filter="flood"><span class="chip-dot flood-dot"></span>Flood</button>
+              <button class="filter-chip" type="button" data-filter="road"><span class="chip-dot road-dot"></span>Road</button>
+              <button class="filter-chip" type="button" data-filter="drainage"><span class="chip-dot drainage-dot"></span>Drainage</button>
+              <button class="filter-chip" type="button" data-filter="rescue"><span class="chip-dot rescue-dot"></span>Rescue</button>
+              <button class="filter-chip" type="button" data-filter="evacuation"><span class="chip-dot center-dot"></span>Centers</button>
+            </div>
+            <div class="map-frame">
+              <div id="incidentMap" aria-label="OpenStreetMap of Rizal Province"></div>
+              <div class="map-demo-label">Academic demo incidents</div>
+              <div class="map-loading" id="mapLoading"><span></span>Loading map data…</div>
+              <div class="location-pick-banner" id="locationPickBanner" hidden><div><strong>Choose the incident location</strong><span>Click anywhere on the map to place the report pin.</span></div><button class="button button-secondary" id="cancelLocationPickButton" type="button">Cancel</button></div>
+            </div>
+          </section>
+
+          <aside class="incident-detail" aria-live="polite">
+            <div class="detail-empty" id="detailEmpty"><span class="empty-map-icon"><svg viewBox="0 0 24 24"><path d="m9 18-6 3V6l6-3 6 3 6-3v15l-6 3-6-3Z"/><path d="M9 3v15M15 6v15"/></svg></span><h3>Select a map marker</h3><p>Incident information, verification status, and actions will appear here.</p></div>
+            <div class="detail-content" id="detailContent" hidden>
+              <div class="detail-topline"><span class="type-badge" id="detailTypeBadge">Flood</span><span class="severity-badge" id="detailSeverityBadge">Moderate</span></div>
+              <p class="detail-area" id="detailArea">Cainta</p><h3 id="detailTitle">Incident title</h3><p class="detail-location" id="detailLocation">Location</p>
+              <div class="detail-meta-grid"><div><span>Reported</span><strong id="detailTime">Just now</strong></div><div><span>Verification</span><strong id="detailVerification">Pending</strong></div><div><span>Status</span><strong id="detailStatus">Active</strong></div><div><span>Confirmations</span><strong id="detailConfirmations">0</strong></div></div>
+              <div class="detail-description"><span>Situation details</span><p id="detailDescription"></p></div>
+              <div class="coordinate-row"><span>Coordinates</span><code id="detailCoordinates">0, 0</code></div>
+              <div class="detail-actions"><button class="button button-secondary" id="shareReportButton" type="button">Share</button><button class="button button-primary" id="confirmReportButton" type="button">Still happening</button></div>
+              <button class="danger-link" id="deleteLocalReportButton" type="button" hidden>Delete my local report</button>
+            </div>
+          </aside>
+        </div>
+
+        <div class="dashboard-lower-grid">
+          <section class="dashboard-list-panel"><div class="panel-heading"><div><span class="eyebrow">Community updates</span><h3>Recent Reports</h3><p>Only this list scrolls when more records are shown.</p></div><span class="count-chip" id="recentReportsCount">0 total</span></div><div class="dashboard-scroll-list"><div class="report-list" id="recentReportList"></div></div></section>
+          <section class="dashboard-center-panel"><div class="panel-heading"><div><span class="eyebrow">Available support</span><h3>Evacuation Centers</h3><p>Open and limited-capacity demo centers.</p></div><span class="count-chip" id="centerPreviewCount">0 open</span></div><div class="dashboard-center-list"><div class="center-list" id="centerPreviewList"></div></div></section>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="appFooter"></div>
+  <div id="shellExtras"></div>
+
+  <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script defer src="assets/js/data/seed-data.js"></script>
+  <script defer src="assets/js/core/store.js"></script>
+  <script defer src="assets/js/core/ui.js"></script>
+  <script defer src="assets/js/core/shell.js"></script>
+  <script defer src="assets/js/pages/map.js"></script>
+</body>
+</html>

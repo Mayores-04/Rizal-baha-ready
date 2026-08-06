@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Scrollable BahaReady incident reports across Rizal Province." />
+  <meta name="theme-color" content="#0f6674" />
+  <title>BahaReady | Rizal Incident Reports</title>
+  <link rel="stylesheet" href="assets/css/base.css" />
+  <link rel="stylesheet" href="assets/css/components.css" />
+  <link rel="stylesheet" href="assets/css/pages.css" />
+  <link rel="stylesheet" href="assets/css/responsive.css" />
+</head>
+<body data-page="reports">
+  <a class="skip-link" href="#mainContent">Skip to main content</a>
+  <div id="appHeader"></div>
+
+  <main id="mainContent" class="page-shell reports-page-shell">
+    <div class="page-container">
+      <div class="page-intro"><div><p class="eyebrow">Community updates</p><h1 id="reportsPageTitle">Rizal Incident Reports</h1><p id="reportsPageDescription">Review demo reports across Rizal. The report list scrolls independently, so the page does not become excessively long.</p></div><button class="button button-primary" type="button" data-open-report>Submit report</button></div>
+
+      <section class="reports-toolbar" aria-label="Report filters">
+        <label class="report-search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.3-3.3"/></svg><input id="reportSearchInput" type="search" placeholder="Search title, road, barangay, or area" /></label>
+        <select id="reportsAreaSelect" aria-label="Filter by Rizal area"></select>
+        <select id="reportSortSelect" aria-label="Sort reports"><option value="newest">Newest first</option><option value="oldest">Oldest first</option><option value="severity">Highest severity</option><option value="verified">Verified first</option><option value="area">Area name</option></select>
+        <button class="button button-secondary" id="exportReportsButton" type="button">Export JSON</button>
+        <div class="reports-filter-wrap filter-row" id="reportTypeFilters"><button class="filter-chip active" type="button" data-filter="all">All</button><button class="filter-chip" type="button" data-filter="flood"><span class="chip-dot flood-dot"></span>Flood</button><button class="filter-chip" type="button" data-filter="road"><span class="chip-dot road-dot"></span>Road</button><button class="filter-chip" type="button" data-filter="drainage"><span class="chip-dot drainage-dot"></span>Drainage</button><button class="filter-chip" type="button" data-filter="rescue"><span class="chip-dot rescue-dot"></span>Rescue</button></div>
+      </section>
+
+      <section class="reports-summary-grid" aria-label="Filtered report summary">
+        <article class="province-summary-card"><span>Visible reports</span><strong id="visibleReportCount">0 reports</strong><small>Current filters</small></article>
+        <article class="province-summary-card"><span>Verified</span><strong id="verifiedReportCount">0</strong><small>Reviewed entries</small></article>
+        <article class="province-summary-card"><span>Pending review</span><strong id="pendingReportCount">0</strong><small>Community submissions</small></article>
+        <article class="province-summary-card"><span>High priority</span><strong id="criticalReportCount">0</strong><small>High or critical</small></article>
+      </section>
+
+      <section class="reports-workspace">
+        <div class="report-panel">
+          <div class="panel-heading"><div><h2>Incident list</h2><p>Scroll inside this panel instead of scrolling through a very long page.</p></div><span class="count-chip">Scrollable</span></div>
+          <div class="report-scroll-region" id="reportScrollRegion"><div class="report-list" id="reportList"></div></div>
+        </div>
+
+        <aside class="report-detail-panel" id="reportDetailPanel" aria-live="polite">
+          <div class="report-detail-scroll">
+            <div class="detail-empty" id="reportDetailEmpty"><span class="empty-map-icon"><svg viewBox="0 0 24 24"><path d="M5 4h14v16H5z"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></span><h3>Select a report</h3><p>The full description and actions will appear here.</p></div>
+            <div class="detail-content" id="reportDetailContent" hidden>
+              <div class="detail-topline"><span class="type-badge" id="reportDetailType">Flood</span><span class="severity-badge" id="reportDetailSeverity">Moderate</span></div>
+              <p class="detail-area" id="reportDetailArea">Cainta</p><h3 id="reportDetailTitle">Incident title</h3><p class="detail-location" id="reportDetailLocation">Location</p>
+              <div class="detail-meta-grid"><div><span>Reported</span><strong id="reportDetailTime">Just now</strong></div><div><span>Verification</span><strong id="reportDetailVerification">Pending</strong></div><div><span>Status</span><strong id="reportDetailStatus">Active</strong></div><div><span>Confirmations</span><strong id="reportDetailConfirmations">0</strong></div></div>
+              <div class="detail-description"><span>Situation details</span><p id="reportDetailDescription"></p></div>
+              <div class="coordinate-row"><span>Coordinates</span><code id="reportDetailCoordinates">0, 0</code></div>
+              <div class="detail-actions"><button class="button button-secondary" id="detailShareButton" type="button">Share</button><button class="button button-primary" id="detailConfirmButton" type="button">Still happening</button></div>
+              <a class="button button-secondary" id="detailMapLink" href="index.html" style="margin-top:8px">View on map</a>
+              <button class="danger-link" id="detailDeleteButton" type="button" hidden>Delete my local report</button>
+            </div>
+          </div>
+          <div class="report-support-tabs"><a class="report-support-link" href="#supportCenters">Evacuation centers</a><a class="report-support-link" href="#supportContacts">Emergency contacts</a></div>
+        </aside>
+      </section>
+
+      <section class="reports-support-grid">
+        <div class="support-panel" id="supportCenters"><div class="panel-heading"><div><h3>Evacuation Centers</h3><p>Support data for the selected area.</p></div><span class="count-chip" id="reportsCenterCount">0 open</span></div><div class="support-scroll-region"><div class="center-list" id="reportsCenterList"></div></div></div>
+        <div class="support-panel" id="supportContacts"><div class="panel-heading"><div><h3>Emergency Contacts</h3><p>National access and available local directory entries.</p></div></div><div class="support-scroll-region"><div class="emergency-contact-list" id="reportsContactList"></div><small class="directory-note">Verify all local numbers before public deployment.</small></div></div>
+      </section>
+    </div>
+  </main>
+
+  <div id="appFooter"></div>
+  <div id="shellExtras"></div>
+  <script defer src="assets/js/data/seed-data.js"></script>
+  <script defer src="assets/js/core/store.js"></script>
+  <script defer src="assets/js/core/ui.js"></script>
+  <script defer src="assets/js/core/shell.js"></script>
+  <script defer src="assets/js/pages/reports.js"></script>
+</body>
+</html>

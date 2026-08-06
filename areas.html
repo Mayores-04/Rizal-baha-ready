@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="BahaReady area status for cities and municipalities across Rizal Province." />
+  <meta name="theme-color" content="#0f6674" />
+  <title>BahaReady | Rizal Area Status</title>
+  <link rel="stylesheet" href="assets/css/base.css" />
+  <link rel="stylesheet" href="assets/css/components.css" />
+  <link rel="stylesheet" href="assets/css/pages.css" />
+  <link rel="stylesheet" href="assets/css/responsive.css" />
+</head>
+<body data-page="areas">
+  <a class="skip-link" href="#mainContent">Skip to main content</a>
+  <div id="appHeader"></div>
+
+  <main id="mainContent" class="page-shell">
+    <div class="page-container">
+      <div class="page-intro">
+        <div><p class="eyebrow">Province-wide view</p><h1>Rizal Area Status</h1><p>Compare the current demonstration status of Antipolo and every municipality in Rizal. The area list has its own scroll region, so the page remains compact and easy to navigate.</p></div>
+        <button class="button button-primary" type="button" data-open-report>Report incident</button>
+      </div>
+
+      <section class="province-summary-grid" aria-label="Province summary">
+        <article class="province-summary-card"><span>Total reports</span><strong id="provinceReportCount">0</strong><small>Demo and local records</small></article>
+        <article class="province-summary-card"><span>Open centers</span><strong id="provinceCenterCount">0</strong><small>Across Rizal</small></article>
+        <article class="province-summary-card"><span>Areas covered</span><strong id="provinceAreaCount">0</strong><small>City and municipalities</small></article>
+        <article class="province-summary-card"><span>Highest alert</span><strong id="highestAlertArea">—</strong><small id="highestAlertLabel">—</small></article>
+      </section>
+
+      <section class="area-workspace">
+        <div class="area-list-panel">
+          <div class="area-list-toolbar"><label class="area-search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.3-3.3"/></svg><input id="areaSearchInput" type="search" placeholder="Search city or municipality" /></label><span class="count-chip" id="areaListCount">14 areas</span></div>
+          <div class="area-scroll-region"><div class="area-card-grid" id="areaCardGrid"></div></div>
+        </div>
+
+        <aside class="area-detail-panel" aria-live="polite">
+          <div class="area-detail-scroll">
+            <div class="area-detail-top"><div><h2 id="areaDetailName">Cainta</h2><span class="area-detail-kind" id="areaDetailKind">Municipality · Rizal</span></div><span class="area-status-badge elevated" id="areaDetailAlert">Elevated alert</span></div>
+            <div class="area-detail-impact"><div class="rainfall-label"><span id="areaDetailRainfall">Heavy rainfall</span><strong id="areaDetailImpact">80%</strong></div><div class="progress-track"><span id="areaDetailImpactBar" style="width:80%"></span></div><div class="area-detail-meta"><span>Reported area impact</span><strong id="areaDetailUpdated">Updated just now</strong></div></div>
+            <div class="area-detail-metrics"><div><strong id="areaDetailReports">0</strong><span>Reports</span></div><div><strong id="areaDetailRoads">0</strong><span>Road</span></div><div><strong id="areaDetailRescue">0</strong><span>Rescue</span></div><div><strong id="areaDetailCenters">0</strong><span>Centers</span></div></div>
+
+            <section class="area-detail-section"><h3>Monitored locations</h3><ul class="area-places-list" id="areaPlacesList"></ul></section>
+            <section class="area-detail-section"><h3>Evacuation centers</h3><div class="center-list" id="areaCenterList"></div></section>
+            <section class="area-detail-section"><h3>Emergency contacts</h3><div class="emergency-contact-list" id="areaContactList"></div><small class="directory-note">Verify local numbers with official LGU directories before public deployment.</small></section>
+          </div>
+          <div class="area-detail-actions"><a class="button button-primary" id="areaDetailMapLink" href="index.html">Open live map</a><a class="button button-secondary" id="areaDetailReportsLink" href="reports.html">View reports</a></div>
+        </aside>
+      </section>
+    </div>
+  </main>
+
+  <div id="appFooter"></div>
+  <div id="shellExtras"></div>
+  <script defer src="assets/js/data/seed-data.js"></script>
+  <script defer src="assets/js/core/store.js"></script>
+  <script defer src="assets/js/core/ui.js"></script>
+  <script defer src="assets/js/core/shell.js"></script>
+  <script defer src="assets/js/pages/areas.js"></script>
+</body>
+</html>

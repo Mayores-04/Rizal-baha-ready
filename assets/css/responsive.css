@@ -1,0 +1,108 @@
+@media (max-width: 1180px) {
+  .desktop-nav { display: none; }
+  .header-actions { margin-left: auto; }
+  .mobile-menu-button { display: grid; }
+  .mobile-nav { position: absolute; left: 0; right: 0; top: var(--header-height); display: grid; gap: 3px; padding: 12px 18px 15px; border-bottom: 1px solid var(--line); background: #fff; box-shadow: 0 10px 25px rgba(20,47,61,.08); transform: translateY(-10px); opacity: 0; pointer-events: none; transition: .16s ease; }
+  .mobile-nav.open { transform: translateY(0); opacity: 1; pointer-events: auto; }
+  .mobile-nav a { padding: 10px; border-radius: 9px; color: var(--muted); font-size: .78rem; font-weight: 700; text-decoration: none; }
+  .mobile-nav a:hover, .mobile-nav a.active { color: var(--text); background: var(--surface-soft); }
+  .mobile-area-select { display: none; }
+  .hero-grid { grid-template-columns: 1fr .78fr; gap: 34px; }
+  .map-toolbar { grid-template-columns: minmax(180px, 1fr) 160px auto; }
+  .map-toolbar #resetMapButton { display: none; }
+  .reports-toolbar { grid-template-columns: minmax(220px, 1fr) 170px 160px; }
+  .reports-toolbar #exportReportsButton { grid-column: 3; }
+  .reports-filter-wrap { grid-column: 1 / 3; grid-row: 2; }
+}
+
+@media (max-width: 980px) {
+  :root { --page: min(100% - 28px, 820px); }
+  .header-area-select, .header-report-button { display: none; }
+  .mobile-area-select { display: grid; gap: 4px; padding: 9px 10px 12px; border-bottom: 1px solid var(--line); }
+  .mobile-area-select span { color: var(--muted); font-size: .62rem; font-weight: 700; }
+  .mobile-area-select select { min-height: 40px; padding: 0 10px; border: 1px solid var(--line); border-radius: 9px; background: #fff; }
+  .hero-grid, .map-workspace, .dashboard-lower-grid, .area-workspace, .reports-workspace, .safety-hero-grid { grid-template-columns: 1fr; }
+  .hero h1 { max-width: 680px; }
+  .community-status-card { max-width: 680px; }
+  .status-metrics { grid-template-columns: repeat(3, 1fr); }
+  .status-metrics article { display: grid; gap: 8px; }
+  .incident-detail { min-height: auto; }
+  .incident-detail .detail-empty { min-height: 260px; }
+  .incident-detail .detail-content { min-height: auto; }
+  .detail-actions { margin-top: 20px; }
+  .area-detail-panel, .report-detail-panel { height: auto; min-height: 0; }
+  .area-detail-scroll, .report-detail-scroll { overflow: visible; }
+  .area-scroll-region, .report-panel { height: min(650px, 68vh); min-height: 470px; }
+  .reports-support-grid { grid-template-columns: 1fr 1fr; }
+  .safety-grid { grid-template-columns: repeat(2, 1fr); }
+  .footer-grid { grid-template-columns: 1fr; align-items: start; }
+  .copyright { text-align: left; }
+}
+
+@media (max-width: 760px) {
+  :root { --page: calc(100% - 22px); --header-height: 64px; }
+  .header-inner { min-height: var(--header-height); gap: 12px; }
+  .brand-copy small { display: none; }
+  .page-shell { padding-top: 34px; }
+  .page-intro { align-items: flex-start; flex-direction: column; gap: 12px; }
+  .hero { padding-top: 38px; }
+  .hero h1 { font-size: 2.55rem; }
+  .hero-description { font-size: .88rem; }
+  .hero-trust-row { display: grid; gap: 8px; }
+  .community-status-card { padding: 19px; }
+  .status-heading h2 { font-size: 1.3rem; }
+  .status-metrics { grid-template-columns: 1fr; }
+  .status-metrics article { display: flex; }
+  .advisory { grid-template-columns: auto 1fr; }
+  .advisory .text-button { grid-column: 2; justify-self: start; padding-left: 0; }
+  .section-heading { align-items: flex-start; flex-direction: column; gap: 12px; }
+  .updated-block { text-align: left; }
+  .overview-stats, .province-summary-grid, .reports-summary-grid { grid-template-columns: 1fr 1fr; }
+  .map-toolbar { grid-template-columns: 1fr 1fr; }
+  .map-search { grid-column: 1 / -1; }
+  .toolbar-area-select { grid-column: 1 / -1; }
+  .map-toolbar #resetMapButton { display: inline-flex; }
+  .map-frame, #incidentMap { min-height: 480px; }
+  .map-card > .filter-row { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: thin; }
+  .filter-chip { flex: 0 0 auto; }
+  .dashboard-scroll-list, .dashboard-center-list { max-height: 420px; }
+  .area-card-grid { grid-template-columns: 1fr; }
+  .area-scroll-region { height: 62vh; min-height: 430px; }
+  .area-detail-metrics { grid-template-columns: 1fr 1fr; }
+  .reports-toolbar { grid-template-columns: 1fr; }
+  .reports-toolbar > * { grid-column: 1 !important; grid-row: auto !important; }
+  .reports-filter-wrap { overflow-x: auto; }
+  .report-panel { height: 65vh; min-height: 460px; }
+  .reports-support-grid { grid-template-columns: 1fr; }
+  .report-card { grid-template-columns: auto minmax(0, 1fr); }
+  .report-card > .type-badge { display: none; }
+  .report-card-title-row .severity-badge { flex: 0 0 auto; }
+  .safety-grid { grid-template-columns: 1fr; }
+  .safety-card { min-height: 150px; }
+  .form-grid.two-column { grid-template-columns: 1fr; }
+  .location-selector { align-items: flex-start; flex-direction: column; }
+  .location-selector > div:last-child { width: 100%; }
+  .location-selector .button { flex: 1; }
+  .modal-backdrop { padding: 10px; }
+  .modal-dialog { max-height: calc(100vh - 20px); border-radius: 14px; }
+  .modal-header, .report-form { padding: 16px; }
+}
+
+@media (max-width: 460px) {
+  .site-header .brand-mark { width: 30px; height: 30px; }
+  .site-header .brand-mark svg { width: 28px; height: 28px; }
+  .site-header .brand-copy strong { font-size: .86rem; }
+  .header-actions { gap: 6px; }
+  .icon-button { width: 36px; height: 36px; }
+  .hero h1 { font-size: 2.2rem; }
+  .overview-stats, .province-summary-grid, .reports-summary-grid { grid-template-columns: 1fr; }
+  .map-toolbar { grid-template-columns: 1fr; }
+  .map-search, .toolbar-area-select { grid-column: 1; }
+  .map-toolbar .button { width: 100%; }
+  .location-pick-banner { align-items: flex-start; flex-direction: column; }
+  .area-detail-actions { grid-template-columns: 1fr; }
+  .detail-meta-grid { grid-template-columns: 1fr; }
+  .detail-actions { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 760px) { .back-to-top { right: 14px; bottom: 14px; width: 40px; height: 40px; } }

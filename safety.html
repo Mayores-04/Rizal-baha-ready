@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="BahaReady flood safety guide and emergency contact directory for Rizal Province." />
+  <meta name="theme-color" content="#0f6674" />
+  <title>BahaReady | Flood Safety Guide</title>
+  <link rel="stylesheet" href="assets/css/base.css" />
+  <link rel="stylesheet" href="assets/css/components.css" />
+  <link rel="stylesheet" href="assets/css/pages.css" />
+  <link rel="stylesheet" href="assets/css/responsive.css" />
+</head>
+<body data-page="safety">
+  <a class="skip-link" href="#mainContent">Skip to main content</a>
+  <div id="appHeader"></div>
+
+  <main id="mainContent" class="page-shell">
+    <div class="page-container">
+      <div class="page-intro"><div><p class="eyebrow">Preparedness</p><h1>Stay Safe During Flooding</h1><p>Simple actions residents can take before and during heavy rainfall, plus an area-based emergency directory for the BahaReady working prototype.</p></div><button class="button button-primary" type="button" data-open-report>Report incident</button></div>
+
+      <section class="safety-hero-grid">
+        <article class="safety-intro-card"><span class="eyebrow">Before leaving home</span><h2>Confirm the route, weather, and official advisory.</h2><p>Community reports can help identify possible problems, but urgent decisions should still be checked against official barangay, municipal, city, provincial, or national advisories.</p><ul class="safety-checklist"><li>Charge phones and power banks before heavy rain.</li><li>Keep medicines, IDs, documents, water, and flashlights ready.</li><li>Avoid walking or driving through moving floodwater.</li><li>Share your route and location with a trusted contact.</li><li>Call 911 for life-threatening police, fire, or medical emergencies.</li></ul></article>
+
+        <aside class="safety-contact-panel"><div class="panel-heading"><div><span class="eyebrow">Emergency directory</span><h3 id="safetyContactTitle">Rizal emergency directory</h3><p id="safetyContactDescription">National emergency access and available local entries.</p></div></div><div class="safety-contact-controls"><select id="safetyAreaSelect" aria-label="Select area for emergency contacts"></select></div><div class="safety-contact-scroll"><div class="emergency-contact-list" id="safetyContactList"></div><small class="directory-note">Only the supplied Cainta contact set is treated as project-provided data. Other local entries remain marked for verification.</small></div></aside>
+      </section>
+
+      <section aria-labelledby="safetyTipsTitle" style="margin-top:28px"><div class="section-heading"><div><p class="eyebrow">Quick reminders</p><h2 id="safetyTipsTitle">Flood Safety Checklist</h2><p>Short reminders that remain easy to scan on desktop and mobile.</p></div></div><div class="safety-grid" id="safetyGrid"></div></section>
+    </div>
+  </main>
+
+  <div id="appFooter"></div>
+  <div id="shellExtras"></div>
+  <script defer src="assets/js/data/seed-data.js"></script>
+  <script defer src="assets/js/core/store.js"></script>
+  <script defer src="assets/js/core/ui.js"></script>
+  <script defer src="assets/js/core/shell.js"></script>
+  <script defer src="assets/js/pages/safety.js"></script>
+</body>
+</html>

@@ -1,0 +1,1951 @@
+{
+  "meta": {
+    "appName": "BahaReady",
+    "version": "3.0.0",
+    "scopeName": "Province of Rizal",
+    "mapCenter": [
+      14.56,
+      121.21
+    ],
+    "mapZoom": 10,
+    "mapBounds": [
+      [
+        14.25,
+        121.04
+      ],
+      [
+        14.84,
+        121.46
+      ]
+    ],
+    "demoData": true,
+    "updatedLabel": "Academic demo dataset",
+    "generatedFor": "Working HTML/CSS/JavaScript prototype"
+  },
+  "provinceSummary": {
+    "alertLevel": "Elevated alert",
+    "alertTone": "elevated",
+    "impactPercent": 67,
+    "rainfallLabel": "Mixed rainfall across Rizal",
+    "updatedMinutesAgo": 1,
+    "advisoryTitle": "Monitor local conditions before inter-city or inter-municipality travel",
+    "advisoryMessage": "Select an area to view its map, reports, evacuation centers, and local emergency directory. All incident records are clearly marked as demonstration data."
+  },
+  "areas": [
+    {
+      "id": "antipolo",
+      "name": "Antipolo",
+      "kind": "City",
+      "center": [
+        14.5866,
+        121.176
+      ],
+      "zoom": 12,
+      "alertLevel": "Moderate alert",
+      "alertTone": "moderate",
+      "impactPercent": 58,
+      "rainfallLabel": "Moderate rainfall",
+      "updatedMinutesAgo": 8,
+      "places": [
+        "Marcos Highway, Brgy. Mayamot",
+        "Sumulong Highway, Brgy. Mambugan",
+        "Masinag Junction area",
+        "Brgy. Cupang access road"
+      ]
+    },
+    {
+      "id": "angono",
+      "name": "Angono",
+      "kind": "Municipality",
+      "center": [
+        14.5266,
+        121.1536
+      ],
+      "zoom": 13,
+      "alertLevel": "Low alert",
+      "alertTone": "low",
+      "impactPercent": 34,
+      "rainfallLabel": "Light rainfall",
+      "updatedMinutesAgo": 14,
+      "places": [
+        "Manila East Road, Brgy. San Isidro",
+        "Baytown area, Brgy. Kalayaan",
+        "Col. Guido Road, Brgy. San Pedro",
+        "Lakeside road, Brgy. Poblacion Itaas"
+      ]
+    },
+    {
+      "id": "baras",
+      "name": "Baras",
+      "kind": "Municipality",
+      "center": [
+        14.521,
+        121.266
+      ],
+      "zoom": 13,
+      "alertLevel": "Moderate alert",
+      "alertTone": "moderate",
+      "impactPercent": 49,
+      "rainfallLabel": "Moderate rainfall",
+      "updatedMinutesAgo": 17,
+      "places": [
+        "Manila East Road, Brgy. San Juan",
+        "Brgy. Pinugay access road",
+        "Brgy. Concepcion roadside",
+        "Near Baras Municipal Hall"
+      ]
+    },
+    {
+      "id": "binangonan",
+      "name": "Binangonan",
+      "kind": "Municipality",
+      "center": [
+        14.4646,
+        121.1917
+      ],
+      "zoom": 12,
+      "alertLevel": "Elevated alert",
+      "alertTone": "elevated",
+      "impactPercent": 72,
+      "rainfallLabel": "Heavy rainfall",
+      "updatedMinutesAgo": 6,
+      "places": [
+        "Manila East Road, Brgy. Darangan",
+        "Brgy. Pantok low-lying area",
+        "Brgy. Libid market road",
+        "Lakeshore access, Brgy. Calumpang"
+      ]
+    },
+    {
+      "id": "cainta",
+      "name": "Cainta",
+      "kind": "Municipality",
+      "center": [
+        14.57995,
+        121.1203
+      ],
+      "zoom": 13,
+      "alertLevel": "Elevated alert",
+      "alertTone": "elevated",
+      "impactPercent": 80,
+      "rainfallLabel": "Heavy rainfall",
+      "updatedMinutesAgo": 2,
+      "places": [
+        "Felix Avenue, Brgy. San Isidro",
+        "A. Bonifacio Avenue, Brgy. San Roque",
+        "Brookside Hills, Brgy. San Isidro",
+        "Karangalan Village, Brgy. San Isidro"
+      ]
+    },
+    {
+      "id": "cardona",
+      "name": "Cardona",
+      "kind": "Municipality",
+      "center": [
+        14.4862,
+        121.2306
+      ],
+      "zoom": 13,
+      "alertLevel": "Moderate alert",
+      "alertTone": "moderate",
+      "impactPercent": 52,
+      "rainfallLabel": "Moderate rainfall",
+      "updatedMinutesAgo": 11,
+      "places": [
+        "National Road, Brgy. Del Remedio",
+        "Brgy. Iglesia lakeside road",
+        "Brgy. Calahan access road",
+        "Near Cardona Municipal Hall"
+      ]
+    },
+    {
+      "id": "jalajala",
+      "name": "Jalajala",
+      "kind": "Municipality",
+      "center": [
+        14.3546,
+        121.3228
+      ],
+      "zoom": 12,
+      "alertLevel": "Low alert",
+      "alertTone": "low",
+      "impactPercent": 29,
+      "rainfallLabel": "Light rainfall",
+      "updatedMinutesAgo": 23,
+      "places": [
+        "J.P. Rizal Street, Brgy. Punta",
+        "Brgy. Paalaman access road",
+        "Brgy. Bayugo roadside",
+        "Near Jalajala Public Market"
+      ]
+    },
+    {
+      "id": "morong",
+      "name": "Morong",
+      "kind": "Municipality",
+      "center": [
+        14.5119,
+        121.2394
+      ],
+      "zoom": 13,
+      "alertLevel": "Moderate alert",
+      "alertTone": "moderate",
+      "impactPercent": 47,
+      "rainfallLabel": "Moderate rainfall",
+      "updatedMinutesAgo": 12,
+      "places": [
+        "Manila East Road, Brgy. San Pedro",
+        "Brgy. Bombongan road",
+        "Brgy. Maybancal access road",
+        "Near Morong Public Market"
+      ]
+    },
+    {
+      "id": "pililla",
+      "name": "Pililla",
+      "kind": "Municipality",
+      "center": [
+        14.4853,
+        121.3064
+      ],
+      "zoom": 12,
+      "alertLevel": "Low alert",
+      "alertTone": "low",
+      "impactPercent": 31,
+      "rainfallLabel": "Light rainfall",
+      "updatedMinutesAgo": 19,
+      "places": [
+        "Manila East Road, Brgy. Bagumbayan",
+        "Brgy. Quisao road",
+        "Brgy. Wawa lakeside area",
+        "Near Pililla Municipal Hall"
+      ]
+    },
+    {
+      "id": "rodriguez",
+      "name": "Rodriguez",
+      "kind": "Municipality",
+      "center": [
+        14.7315,
+        121.1447
+      ],
+      "zoom": 12,
+      "alertLevel": "High alert",
+      "alertTone": "high",
+      "impactPercent": 88,
+      "rainfallLabel": "Intense rainfall",
+      "updatedMinutesAgo": 3,
+      "places": [
+        "M.H. del Pilar Street, Brgy. Balite",
+        "Kasiglahan Village, Brgy. San Jose",
+        "Brgy. Burgos river-adjacent road",
+        "Brgy. San Rafael access road"
+      ]
+    },
+    {
+      "id": "san-mateo",
+      "name": "San Mateo",
+      "kind": "Municipality",
+      "center": [
+        14.6969,
+        121.1219
+      ],
+      "zoom": 12,
+      "alertLevel": "Elevated alert",
+      "alertTone": "elevated",
+      "impactPercent": 76,
+      "rainfallLabel": "Heavy rainfall",
+      "updatedMinutesAgo": 5,
+      "places": [
+        "Gen. Luna Avenue, Brgy. Guitnang Bayan I",
+        "Brgy. Ampid I access road",
+        "Brgy. Banaba riverside area",
+        "Brgy. Dulong Bayan road"
+      ]
+    },
+    {
+      "id": "tanay",
+      "name": "Tanay",
+      "kind": "Municipality",
+      "center": [
+        14.4975,
+        121.2846
+      ],
+      "zoom": 12,
+      "alertLevel": "Moderate alert",
+      "alertTone": "moderate",
+      "impactPercent": 46,
+      "rainfallLabel": "Moderate rainfall",
+      "updatedMinutesAgo": 16,
+      "places": [
+        "Manila East Road, Brgy. Tandang Kutyo",
+        "Sampaloc Road, Brgy. Sampaloc",
+        "Plaza Aldea area",
+        "Brgy. Katipunan Bayani road"
+      ]
+    },
+    {
+      "id": "taytay",
+      "name": "Taytay",
+      "kind": "Municipality",
+      "center": [
+        14.5586,
+        121.1328
+      ],
+      "zoom": 13,
+      "alertLevel": "Elevated alert",
+      "alertTone": "elevated",
+      "impactPercent": 74,
+      "rainfallLabel": "Heavy rainfall",
+      "updatedMinutesAgo": 4,
+      "places": [
+        "Manila East Road, Brgy. Dolores",
+        "Tikling Junction area",
+        "Floodway access, Brgy. San Juan",
+        "Brgy. Muzon market road"
+      ]
+    },
+    {
+      "id": "teresa",
+      "name": "Teresa",
+      "kind": "Municipality",
+      "center": [
+        14.5612,
+        121.2192
+      ],
+      "zoom": 13,
+      "alertLevel": "Moderate alert",
+      "alertTone": "moderate",
+      "impactPercent": 43,
+      "rainfallLabel": "Moderate rainfall",
+      "updatedMinutesAgo": 21,
+      "places": [
+        "Manila East Road, Brgy. Bagumbayan",
+        "Brgy. Dalig road",
+        "Brgy. May-Iba access road",
+        "Near Teresa Municipal Hall"
+      ]
+    }
+  ],
+  "reports": [
+    {
+      "id": "antipolo-01",
+      "areaId": "antipolo",
+      "type": "flood",
+      "title": "Floodwater affecting a low-lying road",
+      "location": "Marcos Highway, Brgy. Mayamot",
+      "description": "Demo report: Water has collected across part of the road. Small vehicles and pedestrians should use caution and confirm conditions before entering the area.",
+      "lat": 14.5766,
+      "lng": 121.167,
+      "severity": "moderate",
+      "status": "active",
+      "verified": true,
+      "verifiedBy": "Demo Antipolo operations desk",
+      "createdMinutesAgo": 7,
+      "confirmations": 2,
+      "source": "demo"
+    },
+    {
+      "id": "antipolo-02",
+      "areaId": "antipolo",
+      "type": "road",
+      "title": "Road access slowed by standing water",
+      "location": "Sumulong Highway, Brgy. Mambugan",
+      "description": "Demo report: Traffic is moving slowly because one lane has standing water and roadside visibility is reduced. An alternate route is recommended for low-clearance vehicles.",
+      "lat": 14.5936,
+      "lng": 121.17,
+      "severity": "moderate",
+      "status": "monitoring",
+      "verified": true,
+      "verifiedBy": "Demo Antipolo operations desk",
+      "createdMinutesAgo": 18,
+      "confirmations": 6,
+      "source": "demo"
+    },
+    {
+      "id": "antipolo-03",
+      "areaId": "antipolo",
+      "type": "drainage",
+      "title": "Drainage inlet needs clearing",
+      "location": "Masinag Junction area",
+      "description": "Demo report: Leaves and plastic waste appear to be obstructing a drainage inlet. Water is building along the curb while the main road remains partly passable.",
+      "lat": 14.5806,
+      "lng": 121.186,
+      "severity": "low",
+      "status": "active",
+      "verified": false,
+      "verifiedBy": "",
+      "createdMinutesAgo": 29,
+      "confirmations": 10,
+      "source": "demo"
+    },
+    {
+      "id": "antipolo-04",
+      "areaId": "antipolo",
+      "type": "rescue",
+      "title": "Residents requesting transport assistance",
+      "location": "Brgy. Cupang access road",
+      "description": "Demo report: Residents in the area have requested transport assistance. Responders can approach from the nearest main road while the report is reviewed.",
+      "lat": 14.5966,
+      "lng": 121.184,
+      "severity": "high",
+      "status": "responding",
+      "verified": true,
+      "verifiedBy": "Demo Antipolo operations desk",
+      "createdMinutesAgo": 40,
+      "confirmations": 14,
+      "source": "demo"
+    },
+    {
+      "id": "angono-01",
+      "areaId": "angono",
+      "type": "flood",
+      "title": "Floodwater affecting a low-lying road",
+      "location": "Manila East Road, Brgy. San Isidro",
+      "description": "Demo report: Water has collected across part of the road. Small vehicles and pedestrians should use caution and confirm conditions before entering the area.",
+      "lat": 14.5173,
+      "lng": 121.144,
+      "severity": "low",
+      "status": "active",
+      "verified": true,
+      "verifiedBy": "Demo Angono operations desk",
+      "createdMinutesAgo": 12,
+      "confirmations": 5,
+      "source": "demo"
+    },
+    {
+      "id": "angono-02",
+      "areaId": "angono",
+      "type": "road",
+      "title": "Road access slowed by standing water",
+      "location": "Baytown area, Brgy. Kalayaan",
+      "description": "Demo report: Traffic is moving slowly because one lane has standing water and roadside visibility is reduced. An alternate route is recommended for low-clearance vehicles.",
+      "lat": 14.5343,
+      "lng": 121.147,
+      "severity": "low",
+      "status": "monitoring",
+      "verified": true,
+      "verifiedBy": "Demo Angono operations desk",
+      "createdMinutesAgo": 23,
+      "confirmations": 9,
+      "source": "demo"
+    },
+    {
+      "id": "angono-03",
+      "areaId": "angono",
+      "type": "drainage",
+      "title": "Drainage inlet needs clearing",
+      "location": "Col. Guido Road, Brgy. San Pedro",
+      "description": "Demo report: Leaves and plastic waste appear to be obstructing a drainage inlet. Water is building along the curb while the main road remains partly passable.",
+      "lat": 14.5213,
+      "lng": 121.163,
+      "severity": "moderate",
+      "status": "active",
+      "verified": true,
+      "verifiedBy": "Demo Angono operations desk",
+      "createdMinutesAgo": 34,
+      "confirmations": 13,
+      "source": "demo"
+    },
+    {
+      "id": "angono-04",
+      "areaId": "angono",
+      "type": "rescue",
+      "title": "Residents requesting transport assistance",
+      "location": "Lakeside road, Brgy. Poblacion Itaas",
+      "description": "Demo report: Residents in the area have requested transport assistance. Responders can approach from the nearest main road while the report is reviewed.",
+      "lat": 14.5373,
+      "lng": 121.161,
+      "severity": "moderate",
+      "status": "responding",
+      "verified": true,
+      "verifiedBy": "Demo Angono operations desk",
+      "createdMinutesAgo": 45,
+      "confirmations": 17,
+      "source": "demo"
+    },
+    {
+      "id": "baras-01",
+      "areaId": "baras",
+      "type": "flood",
+      "title": "Floodwater affecting a low-lying road",
+      "location": "Manila East Road, Brgy. San Juan",
+      "description": "Demo report: Water has collected across part of the road. Small vehicles and pedestrians should use caution and confirm conditions before entering the area.",
+      "lat": 14.5124,
+      "lng": 121.257,
+      "severity": "moderate",
+      "status": "active",
+      "verified": true,
+      "verifiedBy": "Demo Baras operations desk",
+      "createdMinutesAgo": 17,
+      "confirmations": 8,
+      "source": "demo"
+    },
+    {
+      "id": "baras-02",
+      "areaId": "baras",
+      "type": "road",
+      "title": "Road access slowed by standing water",
+      "location": "Brgy. Pinugay access road",
+      "description": "Demo report: Traffic is moving slowly because one lane has standing water and roadside visibility is reduced. An alternate route is recommended for low-clearance vehicles.",
+      "lat": 14.5294,
+      "lng": 121.26,
+      "severity": "moderate",
+      "status": "monitoring",
+      "verified": true,
+      "verifiedBy": "Demo Baras operations desk",
+      "createdMinutesAgo": 28,
+      "confirmations": 12,
+      "source": "demo"
+    },
+    {
+      "id": "baras-03",
+      "areaId": "baras",
+      "type": "drainage",
+      "title": "Drainage inlet needs clearing",
+      "location": "Brgy. Concepcion roadside",
+      "description": "Demo report: Leaves and plastic waste appear to be obstructing a drainage inlet. Water is building along the curb while the main road remains partly passable.",
+      "lat": 14.5164,
+      "lng": 121.276,
+      "severity": "low",
+      "status": "active",
+      "verified": false,
+      "verifiedBy": "",
+      "createdMinutesAgo": 39,
+      "confirmations": 16,
+      "source": "demo"
+    },
+    {
+      "id": "baras-04",
+      "areaId": "baras",
+      "type": "rescue",
+      "title": "Residents requesting transport assistance",
+      "location": "Near Baras Municipal Hall",
+      "description": "Demo report: Residents in the area have requested transport assistance. Responders can approach from the nearest main road while the report is reviewed.",
+      "lat": 14.5324,
+      "lng": 121.274,
+      "severity": "high",
+      "status": "responding",
+      "verified": true,
+      "verifiedBy": "Demo Baras operations desk",
+      "createdMinutesAgo": 50,
+      "confirmations": 4,
+      "source": "demo"
+    },
+    {
+      "id": "binangonan-01",
+      "areaId": "binangonan",
+      "type": "flood",
+      "title": "Floodwater affecting a low-lying road",
+      "location": "Manila East Road, Brgy. Darangan",
+      "description": "Demo report: Water has collected across part of the road. Small vehicles and pedestrians should use caution and confirm conditions before entering the area.",
+      "lat": 14.4546,
+      "lng": 121.1821,
+      "severity": "high",
+      "status": "active",
+      "verified": true,
+      "verifiedBy": "Demo Binangonan operations desk",
+      "createdMinutesAgo": 22,
+      "confirmations": 11,
+      "source": "demo"
+    },
+    {
+      "id": "binangonan-02",
+      "areaId": "binangonan",
+      "type": "road",
+      "title": "Road access slowed by standing water",
+      "location": "Brgy. Pantok low-lying area",
+      "description": "Demo report: Traffic is moving slowly because one lane has standing water and roadside visibility is reduced. An alternate route is recommended for low-clearance vehicles.",
+      "lat": 14.4716,
+      "lng": 121.1851,
+      "severity": "moderate",
+      "status": "monitoring",
+      "verified": true,
+      "verifiedBy": "Demo Binangonan operations desk",
+      "createdMinutesAgo": 33,
+      "confirmations": 15,
+      "source": "demo"
+    },
+    {
+      "id": "binangonan-03",
+      "areaId": "binangonan",
+      "type": "drainage",
+      "title": "Drainage inlet needs clearing",
+      "location": "Brgy. Libid market road",
+      "description": "Demo report: Leaves and plastic waste appear to be obstructing a drainage inlet. Water is building along the curb while the main road remains partly passable.",
+      "lat": 14.4586,
+      "lng": 121.2011,
+      "severity": "moderate",
+      "status": "active",
+      "verified": true,
+      "verifiedBy": "Demo Binangonan operations desk",
+      "createdMinutesAgo": 44,
+      "confirmations": 3,
+      "source": "demo"
+    },
+    {
+      "id": "binangonan-04",
+      "areaId": "binangonan",
+      "type": "rescue",
+      "title": "Residents requesting transport assistance",
+      "location": "Lakeshore access, Brgy. Calumpang",
+      "description": "Demo report: Residents in the area have requested transport assistance. Responders can approach from the nearest main road while the report is reviewed.",
+      "lat": 14.4746,
+      "lng": 121.1991,
+      "severity": "critical",
+      "status": "responding",
+      "verified": true,
+      "verifiedBy": "Demo Binangonan operations desk",
+      "createdMinutesAgo": 55,
+      "confirmations": 7,
+      "source": "demo"
+    },
+    {
+      "id": "cainta-01",
+      "areaId": "cainta",
+      "type": "flood",
+      "title": "Floodwater affecting a low-lying road",
+      "location": "Felix Avenue, Brgy. San Isidro",
+      "description": "Demo report: Water has collected across part of the road. Small vehicles and pedestrians should use caution and confirm conditions before entering the area.",
+      "lat": 14.57065,
+      "lng": 121.1113,
+      "severity": "high",
+      "status": "active",
+      "verified": true,
+      "verifiedBy": "Demo Cainta operations desk",
+      "createdMinutesAgo": 27,
+      "confirmations": 14,
+      "source": "demo"
+    },
+    {
+      "id": "cainta-02",
+      "areaId": "cainta",
+      "type": "road",
+      "title": "Road access slowed by standing water",
+      "location": "A. Bonifacio Avenue, Brgy. San Roque",
+      "description": "Demo report: Traffic is moving slowly because one lane has standing water and roadside visibility is reduced. An alternate route is recommended for low-clearance vehicles.",
+      "lat": 14.58765,
+      "lng": 121.1143,
+      "severity": "moderate",
+      "status": "monitoring",
+      "verified": true,
+      "verifiedBy": "Demo Cainta operations desk",
+      "createdMinutesAgo": 38,
+      "confirmations": 2,
+      "source": "demo"
+    },
+    {
+      "id": "cainta-03",
+      "areaId": "cainta",
+      "type": "drainage",
+      "title": "Drainage inlet needs clearing",
+      "location": "Brookside Hills, Brgy. San Isidro",
+      "description": "Demo report: Leaves and plastic waste appear to be obstructing a drainage inlet. Water is building along the curb while the main road remains partly passable.",
+      "lat": 14.57465,
+      "lng": 121.1303,
+      "severity": "moderate",
+      "status": "active",
+      "verified": false,
+      "verifiedBy": "",
+      "createdMinutesAgo": 49,
+      "confirmations": 6,
+      "source": "demo"
+    },
+    {
+      "id": "cainta-04",
+      "areaId": "cainta",
+      "type": "rescue",
+      "title": "Residents requesting transport assistance",
+      "location": "Karangalan Village, Brgy. San Isidro",
+      "description": "Demo report: Residents in the area have requested transport assistance. Responders can approach from the nearest main road while the report is reviewed.",
+      "lat": 14.59065,
+      "lng": 121.1283,
+      "severity": "critical",
+      "status": "responding",
+      "verified": true,
+      "verifiedBy": "Demo Cainta operations desk",
+      "createdMinutesAgo": 60,
+      "confirmations": 10,
+      "source": "demo"
+    },
+    {
+      "id": "cardona-01",
+      "areaId": "cardona",
+      "type": "flood",
+      "title": "Floodwater affecting a low-lying road",
+      "location": "National Road, Brgy. Del Remedio",
+      "description": "Demo report: Water has collected across part of the road. Small vehicles and pedestrians should use caution and confirm conditions before entering the area.",
+      "lat": 14.4776,
+      "lng": 121.221,
+      "severity": "moderate",
+      "status": "active",
+      "verified": true,
+      "verifiedBy": "Demo Cardona operations desk",
+      "createdMinutesAgo": 32,
+      "confirmations": 17,
+      "source": "demo"
+    },
+    {
+      "id": "cardona-02",
+      "areaId": "cardona",
+      "type": "road",
+      "title": "Road access slowed by standing water",
+      "location": "Brgy. Iglesia lakeside road",
+      "description": "Demo report: Traffic is moving slowly because one lane has standing water and roadside visibility is reduced. An alternate route is recommended for low-clearance vehicles.",
+      "lat": 14.4946,
+      "lng": 121.224,
+      "severity": "moderate",
+      "status": "monitoring",
+      "verified": true,
+      "verifiedBy": "Demo Cardona operations desk",
+      "createdMinutesAgo": 43,
+      "confirmations": 5,
+      "source": "demo"
+    },
+    {
+      "id": "cardona-03",
+      "areaId": "cardona",
+      "type": "drainage",
+      "title": "Drainage inlet needs clearing",
+      "location": "Brgy. Calahan access road",
+      "description": "Demo report: Leaves and plastic waste appear to be obstructing a drainage inlet. Water is building along the curb while the main road remains partly passable.",
+      "lat": 14.4816,
+      "lng": 121.24,
+      "severity": "low",
+      "status": "active",
+      "verified": true,
+      "verifiedBy": "Demo Cardona operations desk",
+      "createdMinutesAgo": 54,
+      "confirmations": 9,
+      "source": "demo"
+    },
+    {
+      "id": "cardona-04",
+      "areaId": "cardona",
+      "type": "rescue",
+      "title": "Residents requesting transport assistance",
+      "location": "Near Cardona Municipal Hall",
+      "description": "Demo report: Residents in the area have requested transport assistance. Responders can approach from the nearest main road while the report is reviewed.",
+      "lat": 14.4976,
+      "lng": 121.238,
+      "severity": "high",
+      "status": "responding",
+      "verified": true,
+      "verifiedBy": "Demo Cardona operations desk",
+      "createdMinutesAgo": 65,
+      "confirmations": 13,
+      "source": "demo"
+    },
+    {
+      "id": "jalajala-01",
+      "areaId": "jalajala",
+      "type": "flood",
+      "title": "Floodwater affecting a low-lying road",
+      "location": "J.P. Rizal Street, Brgy. Punta",
+      "description": "Demo report: Water has collected across part of the road. Small vehicles and pedestrians should use caution and confirm conditions before entering the area.",
+      "lat": 14.3446,
+      "lng": 121.3138,
+      "severity": "low",
+      "status": "active",
+      "verified": true,
+      "verifiedBy": "Demo Jalajala operations desk",
+      "createdMinutesAgo": 37,
+      "confirmations": 4,
+      "source": "demo"
+    },
+    {
+      "id": "jalajala-02",
+      "areaId": "jalajala",
+      "type": "road",
+      "title": "Road access slowed by standing water",
+      "location": "Brgy. Paalaman access road",
+      "description": "Demo report: Traffic is moving slowly because one lane has standing water and roadside visibility is reduced. An alternate route is recommended for low-clearance vehicles.",
+      "lat": 14.3616,
+      "lng": 121.3168,
+      "severity": "low",
+      "status": "monitoring",
+      "verified": true,
+      "verifiedBy": "Demo Jalajala operations desk",
+      "createdMinutesAgo": 48,
+      "confirmations": 8,
+      "source": "demo"
+    },
+    {
+      "id": "jalajala-03",
+      "areaId": "jalajala",
+      "type": "drainage",
+      "title": "Drainage inlet needs clearing",
+      "location": "Brgy. Bayugo roadside",
+      "description": "Demo report: Leaves and plastic waste appear to be obstructing a drainage inlet. Water is building along the curb while the main road remains partly passable.",
+      "lat": 14.3486,
+      "lng": 121.3328,
+      "severity": "moderate",
+      "status": "active",
+      "verified": false,
+      "verifiedBy": "",
+      "createdMinutesAgo": 59,
+      "confirmations": 12,
+      "source": "demo"
+    },
+    {
+      "id": "jalajala-04",
+      "areaId": "jalajala",
+      "type": "rescue",
+      "title": "Residents requesting transport assistance",
+      "location": "Near Jalajala Public Market",
+      "description": "Demo report: Residents in the area have requested transport assistance. Responders can approach from the nearest main road while the report is reviewed.",
+      "lat": 14.3646,
+      "lng": 121.3308,
+      "severity": "moderate",
+      "status": "responding",
+      "verified": true,
+      "verifiedBy": "Demo Jalajala operations desk",
+      "createdMinutesAgo": 70,
+      "confirmations": 16,
+      "source": "demo"
+    },
+    {
+      "id": "morong-01",
+      "areaId": "morong",
+      "type": "flood",
+      "title": "Floodwater affecting a low-lying road",
+      "location": "Manila East Road, Brgy. San Pedro",
+      "description": "Demo report: Water has collected across part of the road. Small vehicles and pedestrians should use caution and confirm conditions before entering the area.",
+      "lat": 14.5026,
+      "lng": 121.2298,
+      "severity": "moderate",
+      "status": "active",
+      "verified": true,
+      "verifiedBy": "Demo Morong operations desk",
+      "createdMinutesAgo": 42,
+      "confirmations": 7,
+      "source": "demo"
+    },
+    {
+      "id": "morong-02",
+      "areaId": "morong",
+      "type": "road",
+      "title": "Road access slowed by standing water",
+      "location": "Brgy. Bombongan road",
+      "description": "Demo report: Traffic is moving slowly because one lane has standing water and roadside visibility is reduced. An alternate route is recommended for low-clearance vehicles.",
+      "lat": 14.5196,
+      "lng": 121.2328,
+      "severity": "moderate",
+      "status": "monitoring",
+      "verified": true,
+      "verifiedBy": "Demo Morong operations desk",
+      "createdMinutesAgo": 53,
+      "confirmations": 11,
+      "source": "demo"
+    },
+    {
+      "id": "morong-03",
+      "areaId": "morong",
+      "type": "drainage",
+      "title": "Drainage inlet needs clearing",
+      "location": "Brgy. Maybancal access road",
+      "description": "Demo report: Leaves and plastic waste appear to be obstructing a drainage inlet. Water is building along the curb while the main road remains partly passable.",
+      "lat": 14.5066,
+      "lng": 121.2488,
+      "severity": "low",
+      "status": "active",
+      "verified": true,
+      "verifiedBy": "Demo Morong operations desk",
+      "createdMinutesAgo": 64,
+      "confirmations": 15,
+      "source": "demo"
+    },
+    {
+      "id": "morong-04",
+      "areaId": "morong",
+      "type": "rescue",
+      "title": "Residents requesting transport assistance",
+      "location": "Near Morong Public Market",
+      "description": "Demo report: Residents in the area have requested transport assistance. Responders can approach from the nearest main road while the report is reviewed.",
+      "lat": 14.5226,
+      "lng": 121.2468,
+      "severity": "high",
+      "status": "responding",
+      "verified": true,
+      "verifiedBy": "Demo Morong operations desk",
+      "createdMinutesAgo": 75,
+      "confirmations": 3,
+      "source": "demo"
+    },
+    {
+      "id": "pililla-01",
+      "areaId": "pililla",
+      "type": "flood",
+      "title": "Floodwater affecting a low-lying road",
+      "location": "Manila East Road, Brgy. Bagumbayan",
+      "description": "Demo report: Water has collected across part of the road. Small vehicles and pedestrians should use caution and confirm conditions before entering the area.",
+      "lat": 14.4767,
+      "lng": 121.2974,
+      "severity": "low",
+      "status": "active",
+      "verified": true,
+      "verifiedBy": "Demo Pililla operations desk",
+      "createdMinutesAgo": 47,
+      "confirmations": 10,
+      "source": "demo"
+    },
+    {
+      "id": "pililla-02",
+      "areaId": "pililla",
+      "type": "road",
+      "title": "Road access slowed by standing water",
+      "location": "Brgy. Quisao road",
+      "description": "Demo report: Traffic is moving slowly because one lane has standing water and roadside visibility is reduced. An alternate route is recommended for low-clearance vehicles.",
+      "lat": 14.4937,
+      "lng": 121.3004,
+      "severity": "low",
+      "status": "monitoring",
+      "verified": true,
+      "verifiedBy": "Demo Pililla operations desk",
+      "createdMinutesAgo": 58,
+      "confirmations": 14,
+      "source": "demo"
+    },
+    {
+      "id": "pililla-03",
+      "areaId": "pililla",
+      "type": "drainage",
+      "title": "Drainage inlet needs clearing",
+      "location": "Brgy. Wawa lakeside area",
+      "description": "Demo report: Leaves and plastic waste appear to be obstructing a drainage inlet. Water is building along the curb while the main road remains partly passable.",
+      "lat": 14.4807,
+      "lng": 121.3164,
+      "severity": "moderate",
+      "status": "active",
+      "verified": false,
+      "verifiedBy": "",
+      "createdMinutesAgo": 69,
+      "confirmations": 2,
+      "source": "demo"
+    },
+    {
+      "id": "pililla-04",
+      "areaId": "pililla",
+      "type": "rescue",
+      "title": "Residents requesting transport assistance",
+      "location": "Near Pililla Municipal Hall",
+      "description": "Demo report: Residents in the area have requested transport assistance. Responders can approach from the nearest main road while the report is reviewed.",
+      "lat": 14.4967,
+      "lng": 121.3144,
+      "severity": "moderate",
+      "status": "responding",
+      "verified": true,
+      "verifiedBy": "Demo Pililla operations desk",
+      "createdMinutesAgo": 80,
+      "confirmations": 6,
+      "source": "demo"
+    },
+    {
+      "id": "rodriguez-01",
+      "areaId": "rodriguez",
+      "type": "flood",
+      "title": "Floodwater affecting a low-lying road",
+      "location": "M.H. del Pilar Street, Brgy. Balite",
+      "description": "Demo report: Water has collected across part of the road. Small vehicles and pedestrians should use caution and confirm conditions before entering the area.",
+      "lat": 14.7215,
+      "lng": 121.1351,
+      "severity": "critical",
+      "status": "active",
+      "verified": true,
+      "verifiedBy": "Demo Rodriguez operations desk",
+      "createdMinutesAgo": 52,
+      "confirmations": 13,
+      "source": "demo"
+    },
+    {
+      "id": "rodriguez-02",
+      "areaId": "rodriguez",
+      "type": "road",
+      "title": "Road access slowed by standing water",
+      "location": "Kasiglahan Village, Brgy. San Jose",
+      "description": "Demo report: Traffic is moving slowly because one lane has standing water and roadside visibility is reduced. An alternate route is recommended for low-clearance vehicles.",
+      "lat": 14.7385,
+      "lng": 121.1381,
+      "severity": "high",
+      "status": "monitoring",
+      "verified": true,
+      "verifiedBy": "Demo Rodriguez operations desk",
+      "createdMinutesAgo": 63,
+      "confirmations": 17,
+      "source": "demo"
+    },
+    {
+      "id": "rodriguez-03",
+      "areaId": "rodriguez",
+      "type": "drainage",
+      "title": "Drainage inlet needs clearing",
+      "location": "Brgy. Burgos river-adjacent road",
+      "description": "Demo report: Leaves and plastic waste appear to be obstructing a drainage inlet. Water is building along the curb while the main road remains partly passable.",
+      "lat": 14.7255,
+      "lng": 121.1541,
+      "severity": "high",
+      "status": "active",
+      "verified": true,
+      "verifiedBy": "Demo Rodriguez operations desk",
+      "createdMinutesAgo": 74,
+      "confirmations": 5,
+      "source": "demo"
+    },
+    {
+      "id": "rodriguez-04",
+      "areaId": "rodriguez",
+      "type": "rescue",
+      "title": "Residents requesting transport assistance",
+      "location": "Brgy. San Rafael access road",
+      "description": "Demo report: Residents in the area have requested transport assistance. Responders can approach from the nearest main road while the report is reviewed.",
+      "lat": 14.7415,
+      "lng": 121.1521,
+      "severity": "critical",
+      "status": "responding",
+      "verified": true,
+      "verifiedBy": "Demo Rodriguez operations desk",
+      "createdMinutesAgo": 85,
+      "confirmations": 9,
+      "source": "demo"
+    },
+    {
+      "id": "san-mateo-01",
+      "areaId": "san-mateo",
+      "type": "flood",
+      "title": "Floodwater affecting a low-lying road",
+      "location": "Gen. Luna Avenue, Brgy. Guitnang Bayan I",
+      "description": "Demo report: Water has collected across part of the road. Small vehicles and pedestrians should use caution and confirm conditions before entering the area.",
+      "lat": 14.6876,
+      "lng": 121.1129,
+      "severity": "high",
+      "status": "active",
+      "verified": true,
+      "verifiedBy": "Demo San Mateo operations desk",
+      "createdMinutesAgo": 57,
+      "confirmations": 16,
+      "source": "demo"
+    },
+    {
+      "id": "san-mateo-02",
+      "areaId": "san-mateo",
+      "type": "road",
+      "title": "Road access slowed by standing water",
+      "location": "Brgy. Ampid I access road",
+      "description": "Demo report: Traffic is moving slowly because one lane has standing water and roadside visibility is reduced. An alternate route is recommended for low-clearance vehicles.",
+      "lat": 14.7046,
+      "lng": 121.1159,
+      "severity": "moderate",
+      "status": "monitoring",
+      "verified": true,
+      "verifiedBy": "Demo San Mateo operations desk",
+      "createdMinutesAgo": 68,
+      "confirmations": 4,
+      "source": "demo"
+    },
+    {
+      "id": "san-mateo-03",
+      "areaId": "san-mateo",
+      "type": "drainage",
+      "title": "Drainage inlet needs clearing",
+      "location": "Brgy. Banaba riverside area",
+      "description": "Demo report: Leaves and plastic waste appear to be obstructing a drainage inlet. Water is building along the curb while the main road remains partly passable.",
+      "lat": 14.6916,
+      "lng": 121.1319,
+      "severity": "moderate",
+      "status": "active",
+      "verified": false,
+      "verifiedBy": "",
+      "createdMinutesAgo": 79,
+      "confirmations": 8,
+      "source": "demo"
+    },
+    {
+      "id": "san-mateo-04",
+      "areaId": "san-mateo",
+      "type": "rescue",
+      "title": "Residents requesting transport assistance",
+      "location": "Brgy. Dulong Bayan road",
+      "description": "Demo report: Residents in the area have requested transport assistance. Responders can approach from the nearest main road while the report is reviewed.",
+      "lat": 14.7076,
+      "lng": 121.1299,
+      "severity": "critical",
+      "status": "responding",
+      "verified": true,
+      "verifiedBy": "Demo San Mateo operations desk",
+      "createdMinutesAgo": 90,
+      "confirmations": 12,
+      "source": "demo"
+    },
+    {
+      "id": "tanay-01",
+      "areaId": "tanay",
+      "type": "flood",
+      "title": "Floodwater affecting a low-lying road",
+      "location": "Manila East Road, Brgy. Tandang Kutyo",
+      "description": "Demo report: Water has collected across part of the road. Small vehicles and pedestrians should use caution and confirm conditions before entering the area.",
+      "lat": 14.4889,
+      "lng": 121.275,
+      "severity": "moderate",
+      "status": "active",
+      "verified": true,
+      "verifiedBy": "Demo Tanay operations desk",
+      "createdMinutesAgo": 62,
+      "confirmations": 3,
+      "source": "demo"
+    },
+    {
+      "id": "tanay-02",
+      "areaId": "tanay",
+      "type": "road",
+      "title": "Road access slowed by standing water",
+      "location": "Sampaloc Road, Brgy. Sampaloc",
+      "description": "Demo report: Traffic is moving slowly because one lane has standing water and roadside visibility is reduced. An alternate route is recommended for low-clearance vehicles.",
+      "lat": 14.5059,
+      "lng": 121.278,
+      "severity": "moderate",
+      "status": "monitoring",
+      "verified": true,
+      "verifiedBy": "Demo Tanay operations desk",
+      "createdMinutesAgo": 73,
+      "confirmations": 7,
+      "source": "demo"
+    },
+    {
+      "id": "tanay-03",
+      "areaId": "tanay",
+      "type": "drainage",
+      "title": "Drainage inlet needs clearing",
+      "location": "Plaza Aldea area",
+      "description": "Demo report: Leaves and plastic waste appear to be obstructing a drainage inlet. Water is building along the curb while the main road remains partly passable.",
+      "lat": 14.4929,
+      "lng": 121.294,
+      "severity": "low",
+      "status": "active",
+      "verified": true,
+      "verifiedBy": "Demo Tanay operations desk",
+      "createdMinutesAgo": 84,
+      "confirmations": 11,
+      "source": "demo"
+    },
+    {
+      "id": "tanay-04",
+      "areaId": "tanay",
+      "type": "rescue",
+      "title": "Residents requesting transport assistance",
+      "location": "Brgy. Katipunan Bayani road",
+      "description": "Demo report: Residents in the area have requested transport assistance. Responders can approach from the nearest main road while the report is reviewed.",
+      "lat": 14.5089,
+      "lng": 121.292,
+      "severity": "high",
+      "status": "responding",
+      "verified": true,
+      "verifiedBy": "Demo Tanay operations desk",
+      "createdMinutesAgo": 95,
+      "confirmations": 15,
+      "source": "demo"
+    },
+    {
+      "id": "taytay-01",
+      "areaId": "taytay",
+      "type": "flood",
+      "title": "Floodwater affecting a low-lying road",
+      "location": "Manila East Road, Brgy. Dolores",
+      "description": "Demo report: Water has collected across part of the road. Small vehicles and pedestrians should use caution and confirm conditions before entering the area.",
+      "lat": 14.5486,
+      "lng": 121.1238,
+      "severity": "high",
+      "status": "active",
+      "verified": true,
+      "verifiedBy": "Demo Taytay operations desk",
+      "createdMinutesAgo": 67,
+      "confirmations": 6,
+      "source": "demo"
+    },
+    {
+      "id": "taytay-02",
+      "areaId": "taytay",
+      "type": "road",
+      "title": "Road access slowed by standing water",
+      "location": "Tikling Junction area",
+      "description": "Demo report: Traffic is moving slowly because one lane has standing water and roadside visibility is reduced. An alternate route is recommended for low-clearance vehicles.",
+      "lat": 14.5656,
+      "lng": 121.1268,
+      "severity": "moderate",
+      "status": "monitoring",
+      "verified": true,
+      "verifiedBy": "Demo Taytay operations desk",
+      "createdMinutesAgo": 78,
+      "confirmations": 10,
+      "source": "demo"
+    },
+    {
+      "id": "taytay-03",
+      "areaId": "taytay",
+      "type": "drainage",
+      "title": "Drainage inlet needs clearing",
+      "location": "Floodway access, Brgy. San Juan",
+      "description": "Demo report: Leaves and plastic waste appear to be obstructing a drainage inlet. Water is building along the curb while the main road remains partly passable.",
+      "lat": 14.5526,
+      "lng": 121.1428,
+      "severity": "moderate",
+      "status": "active",
+      "verified": false,
+      "verifiedBy": "",
+      "createdMinutesAgo": 89,
+      "confirmations": 14,
+      "source": "demo"
+    },
+    {
+      "id": "taytay-04",
+      "areaId": "taytay",
+      "type": "rescue",
+      "title": "Residents requesting transport assistance",
+      "location": "Brgy. Muzon market road",
+      "description": "Demo report: Residents in the area have requested transport assistance. Responders can approach from the nearest main road while the report is reviewed.",
+      "lat": 14.5686,
+      "lng": 121.1408,
+      "severity": "critical",
+      "status": "responding",
+      "verified": true,
+      "verifiedBy": "Demo Taytay operations desk",
+      "createdMinutesAgo": 100,
+      "confirmations": 2,
+      "source": "demo"
+    },
+    {
+      "id": "teresa-01",
+      "areaId": "teresa",
+      "type": "flood",
+      "title": "Floodwater affecting a low-lying road",
+      "location": "Manila East Road, Brgy. Bagumbayan",
+      "description": "Demo report: Water has collected across part of the road. Small vehicles and pedestrians should use caution and confirm conditions before entering the area.",
+      "lat": 14.5519,
+      "lng": 121.2096,
+      "severity": "moderate",
+      "status": "active",
+      "verified": true,
+      "verifiedBy": "Demo Teresa operations desk",
+      "createdMinutesAgo": 72,
+      "confirmations": 9,
+      "source": "demo"
+    },
+    {
+      "id": "teresa-02",
+      "areaId": "teresa",
+      "type": "road",
+      "title": "Road access slowed by standing water",
+      "location": "Brgy. Dalig road",
+      "description": "Demo report: Traffic is moving slowly because one lane has standing water and roadside visibility is reduced. An alternate route is recommended for low-clearance vehicles.",
+      "lat": 14.5689,
+      "lng": 121.2126,
+      "severity": "moderate",
+      "status": "monitoring",
+      "verified": true,
+      "verifiedBy": "Demo Teresa operations desk",
+      "createdMinutesAgo": 83,
+      "confirmations": 13,
+      "source": "demo"
+    },
+    {
+      "id": "teresa-03",
+      "areaId": "teresa",
+      "type": "drainage",
+      "title": "Drainage inlet needs clearing",
+      "location": "Brgy. May-Iba access road",
+      "description": "Demo report: Leaves and plastic waste appear to be obstructing a drainage inlet. Water is building along the curb while the main road remains partly passable.",
+      "lat": 14.5559,
+      "lng": 121.2286,
+      "severity": "low",
+      "status": "active",
+      "verified": true,
+      "verifiedBy": "Demo Teresa operations desk",
+      "createdMinutesAgo": 94,
+      "confirmations": 17,
+      "source": "demo"
+    },
+    {
+      "id": "teresa-04",
+      "areaId": "teresa",
+      "type": "rescue",
+      "title": "Residents requesting transport assistance",
+      "location": "Near Teresa Municipal Hall",
+      "description": "Demo report: Residents in the area have requested transport assistance. Responders can approach from the nearest main road while the report is reviewed.",
+      "lat": 14.5719,
+      "lng": 121.2266,
+      "severity": "high",
+      "status": "responding",
+      "verified": true,
+      "verifiedBy": "Demo Teresa operations desk",
+      "createdMinutesAgo": 105,
+      "confirmations": 5,
+      "source": "demo"
+    }
+  ],
+  "evacuationCenters": [
+    {
+      "id": "antipolo-center-1",
+      "areaId": "antipolo",
+      "name": "Antipolo Central Evacuation Hub (Demo)",
+      "location": "Town/City proper, Antipolo, Rizal",
+      "lat": 14.5916,
+      "lng": 121.172,
+      "status": "open",
+      "capacity": 160,
+      "occupied": 22,
+      "services": [
+        "Registration",
+        "Drinking water",
+        "Charging area"
+      ]
+    },
+    {
+      "id": "antipolo-center-2",
+      "areaId": "antipolo",
+      "name": "Antipolo Community Covered Court (Demo)",
+      "location": "Secondary response zone, Antipolo, Rizal",
+      "lat": 14.5786,
+      "lng": 121.183,
+      "status": "limited",
+      "capacity": 215,
+      "occupied": 53,
+      "services": [
+        "Registration",
+        "Basic first aid"
+      ]
+    },
+    {
+      "id": "angono-center-1",
+      "areaId": "angono",
+      "name": "Angono Central Evacuation Hub (Demo)",
+      "location": "Town/City proper, Angono, Rizal",
+      "lat": 14.5316,
+      "lng": 121.1496,
+      "status": "open",
+      "capacity": 197,
+      "occupied": 41,
+      "services": [
+        "Registration",
+        "Drinking water",
+        "Charging area"
+      ]
+    },
+    {
+      "id": "angono-center-2",
+      "areaId": "angono",
+      "name": "Angono Community Covered Court (Demo)",
+      "location": "Secondary response zone, Angono, Rizal",
+      "lat": 14.5186,
+      "lng": 121.1606,
+      "status": "open",
+      "capacity": 252,
+      "occupied": 72,
+      "services": [
+        "Registration",
+        "Basic first aid"
+      ]
+    },
+    {
+      "id": "baras-center-1",
+      "areaId": "baras",
+      "name": "Baras Central Evacuation Hub (Demo)",
+      "location": "Town/City proper, Baras, Rizal",
+      "lat": 14.526,
+      "lng": 121.262,
+      "status": "open",
+      "capacity": 234,
+      "occupied": 60,
+      "services": [
+        "Registration",
+        "Drinking water",
+        "Charging area"
+      ]
+    },
+    {
+      "id": "baras-center-2",
+      "areaId": "baras",
+      "name": "Baras Community Covered Court (Demo)",
+      "location": "Secondary response zone, Baras, Rizal",
+      "lat": 14.513,
+      "lng": 121.273,
+      "status": "open",
+      "capacity": 289,
+      "occupied": 91,
+      "services": [
+        "Registration",
+        "Basic first aid"
+      ]
+    },
+    {
+      "id": "binangonan-center-1",
+      "areaId": "binangonan",
+      "name": "Binangonan Central Evacuation Hub (Demo)",
+      "location": "Town/City proper, Binangonan, Rizal",
+      "lat": 14.4696,
+      "lng": 121.1877,
+      "status": "open",
+      "capacity": 271,
+      "occupied": 79,
+      "services": [
+        "Registration",
+        "Drinking water",
+        "Charging area"
+      ]
+    },
+    {
+      "id": "binangonan-center-2",
+      "areaId": "binangonan",
+      "name": "Binangonan Community Covered Court (Demo)",
+      "location": "Secondary response zone, Binangonan, Rizal",
+      "lat": 14.4566,
+      "lng": 121.1987,
+      "status": "open",
+      "capacity": 326,
+      "occupied": 110,
+      "services": [
+        "Registration",
+        "Basic first aid"
+      ]
+    },
+    {
+      "id": "cainta-center-1",
+      "areaId": "cainta",
+      "name": "Cainta Central Evacuation Hub (Demo)",
+      "location": "Town/City proper, Cainta, Rizal",
+      "lat": 14.58495,
+      "lng": 121.1163,
+      "status": "open",
+      "capacity": 308,
+      "occupied": 98,
+      "services": [
+        "Registration",
+        "Drinking water",
+        "Charging area"
+      ]
+    },
+    {
+      "id": "cainta-center-2",
+      "areaId": "cainta",
+      "name": "Cainta Community Covered Court (Demo)",
+      "location": "Secondary response zone, Cainta, Rizal",
+      "lat": 14.57195,
+      "lng": 121.1273,
+      "status": "open",
+      "capacity": 363,
+      "occupied": 129,
+      "services": [
+        "Registration",
+        "Basic first aid"
+      ]
+    },
+    {
+      "id": "cardona-center-1",
+      "areaId": "cardona",
+      "name": "Cardona Central Evacuation Hub (Demo)",
+      "location": "Town/City proper, Cardona, Rizal",
+      "lat": 14.4912,
+      "lng": 121.2266,
+      "status": "open",
+      "capacity": 345,
+      "occupied": 117,
+      "services": [
+        "Registration",
+        "Drinking water",
+        "Charging area"
+      ]
+    },
+    {
+      "id": "cardona-center-2",
+      "areaId": "cardona",
+      "name": "Cardona Community Covered Court (Demo)",
+      "location": "Secondary response zone, Cardona, Rizal",
+      "lat": 14.4782,
+      "lng": 121.2376,
+      "status": "limited",
+      "capacity": 160,
+      "occupied": 38,
+      "services": [
+        "Registration",
+        "Basic first aid"
+      ]
+    },
+    {
+      "id": "jalajala-center-1",
+      "areaId": "jalajala",
+      "name": "Jalajala Central Evacuation Hub (Demo)",
+      "location": "Town/City proper, Jalajala, Rizal",
+      "lat": 14.3596,
+      "lng": 121.3188,
+      "status": "open",
+      "capacity": 382,
+      "occupied": 26,
+      "services": [
+        "Registration",
+        "Drinking water",
+        "Charging area"
+      ]
+    },
+    {
+      "id": "jalajala-center-2",
+      "areaId": "jalajala",
+      "name": "Jalajala Community Covered Court (Demo)",
+      "location": "Secondary response zone, Jalajala, Rizal",
+      "lat": 14.3466,
+      "lng": 121.3298,
+      "status": "open",
+      "capacity": 197,
+      "occupied": 57,
+      "services": [
+        "Registration",
+        "Basic first aid"
+      ]
+    },
+    {
+      "id": "morong-center-1",
+      "areaId": "morong",
+      "name": "Morong Central Evacuation Hub (Demo)",
+      "location": "Town/City proper, Morong, Rizal",
+      "lat": 14.5169,
+      "lng": 121.2354,
+      "status": "open",
+      "capacity": 179,
+      "occupied": 45,
+      "services": [
+        "Registration",
+        "Drinking water",
+        "Charging area"
+      ]
+    },
+    {
+      "id": "morong-center-2",
+      "areaId": "morong",
+      "name": "Morong Community Covered Court (Demo)",
+      "location": "Secondary response zone, Morong, Rizal",
+      "lat": 14.5039,
+      "lng": 121.2464,
+      "status": "open",
+      "capacity": 234,
+      "occupied": 76,
+      "services": [
+        "Registration",
+        "Basic first aid"
+      ]
+    },
+    {
+      "id": "pililla-center-1",
+      "areaId": "pililla",
+      "name": "Pililla Central Evacuation Hub (Demo)",
+      "location": "Town/City proper, Pililla, Rizal",
+      "lat": 14.4903,
+      "lng": 121.3024,
+      "status": "open",
+      "capacity": 216,
+      "occupied": 64,
+      "services": [
+        "Registration",
+        "Drinking water",
+        "Charging area"
+      ]
+    },
+    {
+      "id": "pililla-center-2",
+      "areaId": "pililla",
+      "name": "Pililla Community Covered Court (Demo)",
+      "location": "Secondary response zone, Pililla, Rizal",
+      "lat": 14.4773,
+      "lng": 121.3134,
+      "status": "open",
+      "capacity": 271,
+      "occupied": 95,
+      "services": [
+        "Registration",
+        "Basic first aid"
+      ]
+    },
+    {
+      "id": "rodriguez-center-1",
+      "areaId": "rodriguez",
+      "name": "Rodriguez Central Evacuation Hub (Demo)",
+      "location": "Town/City proper, Rodriguez, Rizal",
+      "lat": 14.7365,
+      "lng": 121.1407,
+      "status": "open",
+      "capacity": 253,
+      "occupied": 83,
+      "services": [
+        "Registration",
+        "Drinking water",
+        "Charging area"
+      ]
+    },
+    {
+      "id": "rodriguez-center-2",
+      "areaId": "rodriguez",
+      "name": "Rodriguez Community Covered Court (Demo)",
+      "location": "Secondary response zone, Rodriguez, Rizal",
+      "lat": 14.7235,
+      "lng": 121.1517,
+      "status": "open",
+      "capacity": 308,
+      "occupied": 114,
+      "services": [
+        "Registration",
+        "Basic first aid"
+      ]
+    },
+    {
+      "id": "san-mateo-center-1",
+      "areaId": "san-mateo",
+      "name": "San Mateo Central Evacuation Hub (Demo)",
+      "location": "Town/City proper, San Mateo, Rizal",
+      "lat": 14.7019,
+      "lng": 121.1179,
+      "status": "open",
+      "capacity": 290,
+      "occupied": 102,
+      "services": [
+        "Registration",
+        "Drinking water",
+        "Charging area"
+      ]
+    },
+    {
+      "id": "san-mateo-center-2",
+      "areaId": "san-mateo",
+      "name": "San Mateo Community Covered Court (Demo)",
+      "location": "Secondary response zone, San Mateo, Rizal",
+      "lat": 14.6889,
+      "lng": 121.1289,
+      "status": "limited",
+      "capacity": 345,
+      "occupied": 23,
+      "services": [
+        "Registration",
+        "Basic first aid"
+      ]
+    },
+    {
+      "id": "tanay-center-1",
+      "areaId": "tanay",
+      "name": "Tanay Central Evacuation Hub (Demo)",
+      "location": "Town/City proper, Tanay, Rizal",
+      "lat": 14.5025,
+      "lng": 121.2806,
+      "status": "open",
+      "capacity": 327,
+      "occupied": 121,
+      "services": [
+        "Registration",
+        "Drinking water",
+        "Charging area"
+      ]
+    },
+    {
+      "id": "tanay-center-2",
+      "areaId": "tanay",
+      "name": "Tanay Community Covered Court (Demo)",
+      "location": "Secondary response zone, Tanay, Rizal",
+      "lat": 14.4895,
+      "lng": 121.2916,
+      "status": "open",
+      "capacity": 382,
+      "occupied": 42,
+      "services": [
+        "Registration",
+        "Basic first aid"
+      ]
+    },
+    {
+      "id": "taytay-center-1",
+      "areaId": "taytay",
+      "name": "Taytay Central Evacuation Hub (Demo)",
+      "location": "Town/City proper, Taytay, Rizal",
+      "lat": 14.5636,
+      "lng": 121.1288,
+      "status": "open",
+      "capacity": 364,
+      "occupied": 30,
+      "services": [
+        "Registration",
+        "Drinking water",
+        "Charging area"
+      ]
+    },
+    {
+      "id": "taytay-center-2",
+      "areaId": "taytay",
+      "name": "Taytay Community Covered Court (Demo)",
+      "location": "Secondary response zone, Taytay, Rizal",
+      "lat": 14.5506,
+      "lng": 121.1398,
+      "status": "open",
+      "capacity": 179,
+      "occupied": 61,
+      "services": [
+        "Registration",
+        "Basic first aid"
+      ]
+    },
+    {
+      "id": "teresa-center-1",
+      "areaId": "teresa",
+      "name": "Teresa Central Evacuation Hub (Demo)",
+      "location": "Town/City proper, Teresa, Rizal",
+      "lat": 14.5662,
+      "lng": 121.2152,
+      "status": "open",
+      "capacity": 161,
+      "occupied": 49,
+      "services": [
+        "Registration",
+        "Drinking water",
+        "Charging area"
+      ]
+    },
+    {
+      "id": "teresa-center-2",
+      "areaId": "teresa",
+      "name": "Teresa Community Covered Court (Demo)",
+      "location": "Secondary response zone, Teresa, Rizal",
+      "lat": 14.5532,
+      "lng": 121.2262,
+      "status": "open",
+      "capacity": 216,
+      "occupied": 80,
+      "services": [
+        "Registration",
+        "Basic first aid"
+      ]
+    }
+  ],
+  "contacts": [
+    {
+      "id": "national-911",
+      "areaId": "all",
+      "label": "National Emergency",
+      "display": "911",
+      "tel": "911",
+      "channel": "Call",
+      "note": "Police, fire, and medical emergencies",
+      "verifiedLabel": "National emergency number"
+    },
+    {
+      "id": "cainta-cqry",
+      "areaId": "cainta",
+      "label": "CQRY EMS Rescuer",
+      "display": "Message on Messenger",
+      "tel": "",
+      "channel": "Messenger",
+      "note": "Community emergency responder contact",
+      "verifiedLabel": "Provided project directory"
+    },
+    {
+      "id": "cainta-fire",
+      "areaId": "cainta",
+      "label": "Fire Department",
+      "display": "(02) 8696-2616",
+      "tel": "+63286962616",
+      "alternate": "0945 571 9109",
+      "alternateTel": "+639455719109",
+      "channel": "Call",
+      "note": "Cainta fire response",
+      "verifiedLabel": "Provided project directory"
+    },
+    {
+      "id": "cainta-police",
+      "areaId": "cainta",
+      "label": "Police Department",
+      "display": "(02) 8696-2591",
+      "tel": "+63286962591",
+      "alternate": "0947 509 3039",
+      "alternateTel": "+639475093039",
+      "channel": "Call",
+      "note": "Cainta police assistance",
+      "verifiedLabel": "Provided project directory"
+    },
+    {
+      "id": "cainta-rescue",
+      "areaId": "cainta",
+      "label": "Rescue 131",
+      "display": "(02) 8535-0131",
+      "tel": "+63285350131",
+      "channel": "Call",
+      "note": "24/7 rescue line",
+      "verifiedLabel": "Provided project directory"
+    },
+    {
+      "id": "antipolo-mdrrmo",
+      "areaId": "antipolo",
+      "label": "Antipolo CDRRMO",
+      "display": "Official hotline to be verified",
+      "tel": "",
+      "channel": "Local response office",
+      "note": "Prototype directory entry — replace with the latest official LGU number before deployment",
+      "verifiedLabel": "Demo directory entry"
+    },
+    {
+      "id": "angono-mdrrmo",
+      "areaId": "angono",
+      "label": "Angono MDRRMO",
+      "display": "Official hotline to be verified",
+      "tel": "",
+      "channel": "Local response office",
+      "note": "Prototype directory entry — replace with the latest official LGU number before deployment",
+      "verifiedLabel": "Demo directory entry"
+    },
+    {
+      "id": "baras-mdrrmo",
+      "areaId": "baras",
+      "label": "Baras MDRRMO",
+      "display": "Official hotline to be verified",
+      "tel": "",
+      "channel": "Local response office",
+      "note": "Prototype directory entry — replace with the latest official LGU number before deployment",
+      "verifiedLabel": "Demo directory entry"
+    },
+    {
+      "id": "binangonan-mdrrmo",
+      "areaId": "binangonan",
+      "label": "Binangonan MDRRMO",
+      "display": "Official hotline to be verified",
+      "tel": "",
+      "channel": "Local response office",
+      "note": "Prototype directory entry — replace with the latest official LGU number before deployment",
+      "verifiedLabel": "Demo directory entry"
+    },
+    {
+      "id": "cardona-mdrrmo",
+      "areaId": "cardona",
+      "label": "Cardona MDRRMO",
+      "display": "Official hotline to be verified",
+      "tel": "",
+      "channel": "Local response office",
+      "note": "Prototype directory entry — replace with the latest official LGU number before deployment",
+      "verifiedLabel": "Demo directory entry"
+    },
+    {
+      "id": "jalajala-mdrrmo",
+      "areaId": "jalajala",
+      "label": "Jalajala MDRRMO",
+      "display": "Official hotline to be verified",
+      "tel": "",
+      "channel": "Local response office",
+      "note": "Prototype directory entry — replace with the latest official LGU number before deployment",
+      "verifiedLabel": "Demo directory entry"
+    },
+    {
+      "id": "morong-mdrrmo",
+      "areaId": "morong",
+      "label": "Morong MDRRMO",
+      "display": "Official hotline to be verified",
+      "tel": "",
+      "channel": "Local response office",
+      "note": "Prototype directory entry — replace with the latest official LGU number before deployment",
+      "verifiedLabel": "Demo directory entry"
+    },
+    {
+      "id": "pililla-mdrrmo",
+      "areaId": "pililla",
+      "label": "Pililla MDRRMO",
+      "display": "Official hotline to be verified",
+      "tel": "",
+      "channel": "Local response office",
+      "note": "Prototype directory entry — replace with the latest official LGU number before deployment",
+      "verifiedLabel": "Demo directory entry"
+    },
+    {
+      "id": "rodriguez-mdrrmo",
+      "areaId": "rodriguez",
+      "label": "Rodriguez MDRRMO",
+      "display": "Official hotline to be verified",
+      "tel": "",
+      "channel": "Local response office",
+      "note": "Prototype directory entry — replace with the latest official LGU number before deployment",
+      "verifiedLabel": "Demo directory entry"
+    },
+    {
+      "id": "san-mateo-mdrrmo",
+      "areaId": "san-mateo",
+      "label": "San Mateo MDRRMO",
+      "display": "Official hotline to be verified",
+      "tel": "",
+      "channel": "Local response office",
+      "note": "Prototype directory entry — replace with the latest official LGU number before deployment",
+      "verifiedLabel": "Demo directory entry"
+    },
+    {
+      "id": "tanay-mdrrmo",
+      "areaId": "tanay",
+      "label": "Tanay MDRRMO",
+      "display": "Official hotline to be verified",
+      "tel": "",
+      "channel": "Local response office",
+      "note": "Prototype directory entry — replace with the latest official LGU number before deployment",
+      "verifiedLabel": "Demo directory entry"
+    },
+    {
+      "id": "taytay-mdrrmo",
+      "areaId": "taytay",
+      "label": "Taytay MDRRMO",
+      "display": "Official hotline to be verified",
+      "tel": "",
+      "channel": "Local response office",
+      "note": "Prototype directory entry — replace with the latest official LGU number before deployment",
+      "verifiedLabel": "Demo directory entry"
+    },
+    {
+      "id": "teresa-mdrrmo",
+      "areaId": "teresa",
+      "label": "Teresa MDRRMO",
+      "display": "Official hotline to be verified",
+      "tel": "",
+      "channel": "Local response office",
+      "note": "Prototype directory entry — replace with the latest official LGU number before deployment",
+      "verifiedLabel": "Demo directory entry"
+    }
+  ],
+  "safetyTips": [
+    {
+      "title": "Avoid moving floodwater",
+      "description": "Do not walk or drive through fast-moving water. Turn around and use a verified alternate route."
+    },
+    {
+      "title": "Prepare essential items",
+      "description": "Keep medicines, documents, drinking water, flashlights, chargers, and a power bank ready."
+    },
+    {
+      "title": "Check the selected area",
+      "description": "Reports are grouped by city or municipality. Confirm that you are viewing the correct Rizal locality before traveling."
+    },
+    {
+      "title": "Follow official advisories",
+      "description": "Community reports are leads only. Confirm urgent decisions through official barangay, city, municipal, or provincial advisories."
+    }
+  ],
+  "notifications": [
+    {
+      "areaId": "all",
+      "title": "Rizal-wide demo map loaded",
+      "time": "Just now"
+    },
+    {
+      "areaId": "cainta",
+      "title": "Cainta status moved to elevated alert",
+      "time": "2 minutes ago"
+    },
+    {
+      "areaId": "taytay",
+      "title": "Two Taytay reports were verified",
+      "time": "9 minutes ago"
+    },
+    {
+      "areaId": "rodriguez",
+      "title": "Rodriguez rescue report marked responding",
+      "time": "13 minutes ago"
+    },
+    {
+      "areaId": "san-mateo",
+      "title": "San Mateo center capacity updated",
+      "time": "18 minutes ago"
+    }
+  ]
+}
