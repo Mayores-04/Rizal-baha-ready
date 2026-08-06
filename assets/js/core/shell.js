@@ -9,7 +9,19 @@
     { id: 'safety', href: 'safety.html', label: 'Safety' }
   ];
 
-  const brandMark = '<span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M16 3.5c5.7 5.9 9.2 10.3 9.2 15.3A9.2 9.2 0 1 1 6.8 18.8C6.8 13.8 10.3 9.4 16 3.5Z" fill="currentColor"/><path d="M11 19.2c1.3 1.6 3 2.4 5 2.4s3.7-.8 5-2.4" fill="none" stroke="white" stroke-width="2" stroke-linecap="round"/></svg></span>';
+  const brandMark = `
+    <span class="brand-mark" aria-hidden="true">
+      <img
+        class="brand-logo"
+        src="assets/logo.png"
+        alt=""
+        width="34"
+        height="34"
+        loading="eager"
+        decoding="async"
+      />
+    </span>
+  `;
 
   const header = document.getElementById('appHeader');
   const footer = document.getElementById('appFooter');
